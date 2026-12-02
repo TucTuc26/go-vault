@@ -1,35 +1,35 @@
 {
  "schema": 1,
- "builtAt": "2026-11-24T22:23:04.490Z",
- "dataVersion": "123239462583d25f",
+ "builtAt": "2026-12-02T02:16:19.473Z",
+ "dataVersion": "b1509b4d83fef494",
  "sources": [
   {
    "name": "PvPoke",
    "url": "https://github.com/pvpoke/pvpoke",
    "license": "MIT",
-   "version": "0b50ccac64e1749a",
-   "fetchedAt": "2026-11-24T22:23:01.443Z"
+   "version": "dd4bfa3528d0b5ee",
+   "fetchedAt": "2026-12-02T02:16:16.464Z"
   },
   {
    "name": "PokeMiners game_masters",
    "url": "https://github.com/PokeMiners/game_masters",
    "license": "Datos del juego (sin licencia explícita)",
    "version": "2026-08-28T07:35:50.208Z",
-   "fetchedAt": "2026-11-24T22:23:01.443Z"
+   "fetchedAt": "2026-12-02T02:16:16.464Z"
   },
   {
    "name": "PokeAPI",
    "url": "https://github.com/PokeAPI/pokeapi",
    "license": "BSD-3-Clause (datos)",
    "version": "master",
-   "fetchedAt": "2026-11-24T22:23:01.443Z"
+   "fetchedAt": "2026-12-02T02:16:16.464Z"
   },
   {
    "name": "PokeAPI sprites",
    "url": "https://github.com/PokeAPI/sprites",
    "license": "CC0 (sprites; por URL)",
    "version": "master",
-   "fetchedAt": "2026-11-24T22:23:01.443Z"
+   "fetchedAt": "2026-12-02T02:16:16.464Z"
   }
  ],
  "files": {
@@ -38,60 +38,52 @@
    "bytes": 3604
   },
   "species.json": {
-   "hash": "17522658e23c4820",
-   "bytes": 845541
+   "hash": "f70643924dfb1bac",
+   "bytes": 846429
   },
   "moves.json": {
-   "hash": "3996f80b0753dc50",
-   "bytes": 79731
+   "hash": "76215c0e71260c62",
+   "bytes": 79968
   },
   "formats.json": {
-   "hash": "74f16f82ff79dada",
-   "bytes": 3582
+   "hash": "c4ee1e1c3bddef63",
+   "bytes": 2036
   },
   "cups.json": {
-   "hash": "77325cf7b6e797ef",
-   "bytes": 10569
+   "hash": "93d55b112d27b797",
+   "bytes": 4715
   },
   "names-es.json": {
    "hash": "fd0563ed71334726",
    "bytes": 25225
   },
   "rankings/all-1500.json": {
-   "hash": "2b3e6c72ae6eda26",
-   "bytes": 334438
+   "hash": "551aa73d243ccbef",
+   "bytes": 334208
   },
   "rankings/all-2500.json": {
-   "hash": "664ae637489cf291",
-   "bytes": 262063
+   "hash": "7178dec2634235ce",
+   "bytes": 262665
   },
   "rankings/all-10000.json": {
-   "hash": "6ce956a0150cf413",
-   "bytes": 147036
+   "hash": "0fb14ff200725f0a",
+   "bytes": 147197
   },
   "rankings/all-500.json": {
    "hash": "7ed8331a23735159",
    "bytes": 73718
   },
   "rankings/mega-1500.json": {
-   "hash": "357e7094cc621755",
-   "bytes": 352420
+   "hash": "6af2bab502b09df0",
+   "bytes": 352582
   },
   "rankings/mega-2500.json": {
-   "hash": "86c1edaae0c01137",
-   "bytes": 280365
+   "hash": "e3fc42469e5827e8",
+   "bytes": 281307
   },
   "rankings/mega-10000.json": {
-   "hash": "c61324705cebff3a",
-   "bytes": 168093
-  },
-  "rankings/laic2027gbl-1500.json": {
-   "hash": "f740edde7e036531",
-   "bytes": 233283
-  },
-  "rankings/laic2027-1500.json": {
-   "hash": "4ec615ff58f30b30",
-   "bytes": 251156
+   "hash": "d906efea34984908",
+   "bytes": 168194
   },
   "rankings/spectral-1500.json": {
    "hash": "67d5dca9e9fdfc98",
@@ -105,17 +97,13 @@
    "hash": "16a0c1fff5e1804c",
    "bytes": 151208
   },
-  "rankings/trail-1500.json": {
-   "hash": "7e5226a0649d8229",
-   "bytes": 104683
-  },
   "rankings/fable-1500.json": {
    "hash": "75f95c5d65e27659",
    "bytes": 112395
   },
   "rankings/gymbreakers-1500.json": {
-   "hash": "50f80ae5966198a0",
-   "bytes": 127842
+   "hash": "79c3be24cf6ad3b4",
+   "bytes": 128385
   },
   "rankings/premier-10000.json": {
    "hash": "71829df0dd18ce76",
@@ -136,7 +124,7 @@
    "cup": "all",
    "cp": 1500,
    "title": "Super Liga",
-   "count": 1156
+   "count": 1157
   },
   {
    "key": "all-2500",
@@ -164,35 +152,21 @@
    "cup": "mega",
    "cp": 1500,
    "title": "Mega Great League",
-   "count": 1219
+   "count": 1221
   },
   {
    "key": "mega-2500",
    "cup": "mega",
    "cp": 2500,
    "title": "Mega Ultra League",
-   "count": 916
+   "count": 917
   },
   {
    "key": "mega-10000",
    "cup": "mega",
    "cp": 10000,
    "title": "Mega Master League",
-   "count": 473
-  },
-  {
-   "key": "laic2027gbl-1500",
-   "cup": "laic2027gbl",
-   "cp": 1500,
-   "title": "LAIC 2027 Cup (GBL)",
-   "count": 776
-  },
-  {
-   "key": "laic2027-1500",
-   "cup": "laic2027",
-   "cp": 1500,
-   "title": "LAIC 2027 Championship Series Cup",
-   "count": 835
+   "count": 474
   },
   {
    "key": "spectral-1500",
@@ -216,13 +190,6 @@
    "count": 418
   },
   {
-   "key": "trail-1500",
-   "cup": "trail",
-   "cp": 1500,
-   "title": "Devon Trail Cup",
-   "count": 250
-  },
-  {
    "key": "fable-1500",
    "cup": "fable",
    "cp": 1500,
@@ -234,7 +201,7 @@
    "cup": "gymbreakers",
    "cp": 1500,
    "title": "Gymbreakers Invitational Season 7",
-   "count": 374
+   "count": 376
   },
   {
    "key": "premier-10000",
