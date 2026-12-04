@@ -1,35 +1,35 @@
 {
  "schema": 1,
- "builtAt": "2026-12-02T02:16:19.473Z",
- "dataVersion": "b1509b4d83fef494",
+ "builtAt": "2026-12-04T07:52:38.680Z",
+ "dataVersion": "aa8ba669bb61ccb2",
  "sources": [
   {
    "name": "PvPoke",
    "url": "https://github.com/pvpoke/pvpoke",
    "license": "MIT",
-   "version": "dd4bfa3528d0b5ee",
-   "fetchedAt": "2026-12-02T02:16:16.464Z"
+   "version": "5aaed1c8a0877d95",
+   "fetchedAt": "2026-12-04T07:52:32.772Z"
   },
   {
    "name": "PokeMiners game_masters",
    "url": "https://github.com/PokeMiners/game_masters",
    "license": "Datos del juego (sin licencia explícita)",
    "version": "2026-08-28T07:35:50.208Z",
-   "fetchedAt": "2026-12-02T02:16:16.464Z"
+   "fetchedAt": "2026-12-04T07:52:32.772Z"
   },
   {
    "name": "PokeAPI",
    "url": "https://github.com/PokeAPI/pokeapi",
    "license": "BSD-3-Clause (datos)",
    "version": "master",
-   "fetchedAt": "2026-12-02T02:16:16.464Z"
+   "fetchedAt": "2026-12-04T07:52:32.772Z"
   },
   {
    "name": "PokeAPI sprites",
    "url": "https://github.com/PokeAPI/sprites",
    "license": "CC0 (sprites; por URL)",
    "version": "master",
-   "fetchedAt": "2026-12-02T02:16:16.464Z"
+   "fetchedAt": "2026-12-04T07:52:32.772Z"
   }
  ],
  "files": {
@@ -38,8 +38,8 @@
    "bytes": 3604
   },
   "species.json": {
-   "hash": "f70643924dfb1bac",
-   "bytes": 846429
+   "hash": "bba113a5cf7808fb",
+   "bytes": 846463
   },
   "moves.json": {
    "hash": "76215c0e71260c62",
@@ -58,12 +58,12 @@
    "bytes": 25225
   },
   "rankings/all-1500.json": {
-   "hash": "551aa73d243ccbef",
+   "hash": "1a7fc965717fc3e2",
    "bytes": 334208
   },
   "rankings/all-2500.json": {
-   "hash": "7178dec2634235ce",
-   "bytes": 262665
+   "hash": "31f177fb9b22e453",
+   "bytes": 262717
   },
   "rankings/all-10000.json": {
    "hash": "0fb14ff200725f0a",
@@ -74,16 +74,16 @@
    "bytes": 73718
   },
   "rankings/mega-1500.json": {
-   "hash": "6af2bab502b09df0",
-   "bytes": 352582
+   "hash": "898dac5b79d34970",
+   "bytes": 352604
   },
   "rankings/mega-2500.json": {
-   "hash": "e3fc42469e5827e8",
-   "bytes": 281307
+   "hash": "6deebb4544a93ce0",
+   "bytes": 281309
   },
   "rankings/mega-10000.json": {
-   "hash": "d906efea34984908",
-   "bytes": 168194
+   "hash": "246212012c7e6020",
+   "bytes": 168240
   },
   "rankings/spectral-1500.json": {
    "hash": "67d5dca9e9fdfc98",
