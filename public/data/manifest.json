@@ -1,35 +1,35 @@
 {
  "schema": 1,
- "builtAt": "2026-12-04T07:52:38.680Z",
- "dataVersion": "aa8ba669bb61ccb2",
+ "builtAt": "2026-12-07T08:00:21.933Z",
+ "dataVersion": "c542f1248f48da77",
  "sources": [
   {
    "name": "PvPoke",
    "url": "https://github.com/pvpoke/pvpoke",
    "license": "MIT",
-   "version": "5aaed1c8a0877d95",
-   "fetchedAt": "2026-12-04T07:52:32.772Z"
+   "version": "2cb56288114bfe9d",
+   "fetchedAt": "2026-12-07T08:00:18.017Z"
   },
   {
    "name": "PokeMiners game_masters",
    "url": "https://github.com/PokeMiners/game_masters",
    "license": "Datos del juego (sin licencia explícita)",
    "version": "2026-08-28T07:35:50.208Z",
-   "fetchedAt": "2026-12-04T07:52:32.772Z"
+   "fetchedAt": "2026-12-07T08:00:18.017Z"
   },
   {
    "name": "PokeAPI",
    "url": "https://github.com/PokeAPI/pokeapi",
    "license": "BSD-3-Clause (datos)",
    "version": "master",
-   "fetchedAt": "2026-12-04T07:52:32.772Z"
+   "fetchedAt": "2026-12-07T08:00:18.017Z"
   },
   {
    "name": "PokeAPI sprites",
    "url": "https://github.com/PokeAPI/sprites",
    "license": "CC0 (sprites; por URL)",
    "version": "master",
-   "fetchedAt": "2026-12-04T07:52:32.772Z"
+   "fetchedAt": "2026-12-07T08:00:18.017Z"
   }
  ],
  "files": {
@@ -46,12 +46,12 @@
    "bytes": 79968
   },
   "formats.json": {
-   "hash": "c4ee1e1c3bddef63",
-   "bytes": 2036
+   "hash": "117810eed2b69306",
+   "bytes": 2261
   },
   "cups.json": {
-   "hash": "93d55b112d27b797",
-   "bytes": 4715
+   "hash": "53cecc07e08ad912",
+   "bytes": 4958
   },
   "names-es.json": {
    "hash": "fd0563ed71334726",
@@ -85,6 +85,10 @@
    "hash": "246212012c7e6020",
    "bytes": 168240
   },
+  "rankings/mountain-1500.json": {
+   "hash": "4e55ca60ab763f5d",
+   "bytes": 122037
+  },
   "rankings/spectral-1500.json": {
    "hash": "67d5dca9e9fdfc98",
    "bytes": 82919
@@ -102,8 +106,8 @@
    "bytes": 112395
   },
   "rankings/gymbreakers-1500.json": {
-   "hash": "79c3be24cf6ad3b4",
-   "bytes": 128385
+   "hash": "626e972db43a6ae8",
+   "bytes": 126816
   },
   "rankings/premier-10000.json": {
    "hash": "71829df0dd18ce76",
@@ -169,6 +173,13 @@
    "count": 474
   },
   {
+   "key": "mountain-1500",
+   "cup": "mountain",
+   "cp": 1500,
+   "title": "Mountain Cup",
+   "count": 326
+  },
+  {
    "key": "spectral-1500",
    "cup": "spectral",
    "cp": 1500,
@@ -201,7 +212,7 @@
    "cup": "gymbreakers",
    "cp": 1500,
    "title": "Gymbreakers Invitational Season 7",
-   "count": 376
+   "count": 371
   },
   {
    "key": "premier-10000",
