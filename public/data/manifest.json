@@ -1,35 +1,35 @@
 {
  "schema": 1,
- "builtAt": "2026-12-09T03:46:11.457Z",
- "dataVersion": "0bb0e6bad660faba",
+ "builtAt": "2026-12-10T14:25:19.421Z",
+ "dataVersion": "0c40997d809ec0d2",
  "sources": [
   {
    "name": "PvPoke",
    "url": "https://github.com/pvpoke/pvpoke",
    "license": "MIT",
-   "version": "f852f8f38ead09f3",
-   "fetchedAt": "2026-12-09T03:46:00.272Z"
+   "version": "a5b19afcb338a54c",
+   "fetchedAt": "2026-12-10T14:25:12.408Z"
   },
   {
    "name": "PokeMiners game_masters",
    "url": "https://github.com/PokeMiners/game_masters",
    "license": "Datos del juego (sin licencia explícita)",
    "version": "2026-08-28T07:35:50.208Z",
-   "fetchedAt": "2026-12-09T03:46:00.272Z"
+   "fetchedAt": "2026-12-10T14:25:12.408Z"
   },
   {
    "name": "PokeAPI",
    "url": "https://github.com/PokeAPI/pokeapi",
    "license": "BSD-3-Clause (datos)",
    "version": "master",
-   "fetchedAt": "2026-12-09T03:46:00.272Z"
+   "fetchedAt": "2026-12-10T14:25:12.408Z"
   },
   {
    "name": "PokeAPI sprites",
    "url": "https://github.com/PokeAPI/sprites",
    "license": "CC0 (sprites; por URL)",
    "version": "master",
-   "fetchedAt": "2026-12-09T03:46:00.272Z"
+   "fetchedAt": "2026-12-10T14:25:12.408Z"
   }
  ],
  "files": {
@@ -38,20 +38,20 @@
    "bytes": 3604
   },
   "species.json": {
-   "hash": "bba113a5cf7808fb",
-   "bytes": 846463
+   "hash": "115929428270fb01",
+   "bytes": 846915
   },
   "moves.json": {
    "hash": "76215c0e71260c62",
    "bytes": 79968
   },
   "formats.json": {
-   "hash": "117810eed2b69306",
-   "bytes": 2261
+   "hash": "456777bb0987765c",
+   "bytes": 2801
   },
   "cups.json": {
-   "hash": "53cecc07e08ad912",
-   "bytes": 4958
+   "hash": "60918485108dfc76",
+   "bytes": 5599
   },
   "names-es.json": {
    "hash": "fd0563ed71334726",
@@ -89,6 +89,10 @@
    "hash": "4e55ca60ab763f5d",
    "bytes": 122037
   },
+  "rankings/euic2027-1500.json": {
+   "hash": "a621043a419ef270",
+   "bytes": 110612
+  },
   "rankings/spectral-1500.json": {
    "hash": "67d5dca9e9fdfc98",
    "bytes": 82919
@@ -101,9 +105,9 @@
    "hash": "16a0c1fff5e1804c",
    "bytes": 151208
   },
-  "rankings/fable-1500.json": {
-   "hash": "75f95c5d65e27659",
-   "bytes": 112395
+  "rankings/paw-1500.json": {
+   "hash": "cf4c9deff3f10081",
+   "bytes": 37001
   },
   "rankings/gymbreakers-1500.json": {
    "hash": "626e972db43a6ae8",
@@ -180,6 +184,13 @@
    "count": 326
   },
   {
+   "key": "euic2027-1500",
+   "cup": "euic2027",
+   "cp": 1500,
+   "title": "EUIC 2027 Championship Series Cup",
+   "count": 289
+  },
+  {
    "key": "spectral-1500",
    "cup": "spectral",
    "cp": 1500,
@@ -201,11 +212,11 @@
    "count": 418
   },
   {
-   "key": "fable-1500",
-   "cup": "fable",
+   "key": "paw-1500",
+   "cup": "paw",
    "cp": 1500,
-   "title": "Devon Fable Cup",
-   "count": 297
+   "title": "Devon Paw Cup",
+   "count": 60
   },
   {
    "key": "gymbreakers-1500",
@@ -238,6 +249,6 @@
  ],
  "warnings": [
   "El Game Master de PokeMiners no se actualiza desde 2026-08-28T07:35:50.208Z; los datos del juego podrían estar desactualizados.",
-  "12 especies liberadas de PvPoke sin plantilla en el Game Master (se usan datos de PvPoke)."
+  "13 especies liberadas de PvPoke sin plantilla en el Game Master (se usan datos de PvPoke)."
  ]
 }
