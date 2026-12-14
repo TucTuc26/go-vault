@@ -1,35 +1,35 @@
 {
  "schema": 1,
- "builtAt": "2026-12-10T14:25:19.421Z",
- "dataVersion": "0c40997d809ec0d2",
+ "builtAt": "2026-12-14T07:49:22.910Z",
+ "dataVersion": "8fbd739b3dc83e39",
  "sources": [
   {
    "name": "PvPoke",
    "url": "https://github.com/pvpoke/pvpoke",
    "license": "MIT",
-   "version": "a5b19afcb338a54c",
-   "fetchedAt": "2026-12-10T14:25:12.408Z"
+   "version": "6951d5f4f18bf18b",
+   "fetchedAt": "2026-12-14T07:49:20.215Z"
   },
   {
    "name": "PokeMiners game_masters",
    "url": "https://github.com/PokeMiners/game_masters",
    "license": "Datos del juego (sin licencia explícita)",
    "version": "2026-08-28T07:35:50.208Z",
-   "fetchedAt": "2026-12-10T14:25:12.408Z"
+   "fetchedAt": "2026-12-14T07:49:20.215Z"
   },
   {
    "name": "PokeAPI",
    "url": "https://github.com/PokeAPI/pokeapi",
    "license": "BSD-3-Clause (datos)",
    "version": "master",
-   "fetchedAt": "2026-12-10T14:25:12.408Z"
+   "fetchedAt": "2026-12-14T07:49:20.215Z"
   },
   {
    "name": "PokeAPI sprites",
    "url": "https://github.com/PokeAPI/sprites",
    "license": "CC0 (sprites; por URL)",
    "version": "master",
-   "fetchedAt": "2026-12-10T14:25:12.408Z"
+   "fetchedAt": "2026-12-14T07:49:20.215Z"
   }
  ],
  "files": {
@@ -46,12 +46,12 @@
    "bytes": 79968
   },
   "formats.json": {
-   "hash": "456777bb0987765c",
-   "bytes": 2801
+   "hash": "8b1f81d3761145b6",
+   "bytes": 3043
   },
   "cups.json": {
-   "hash": "60918485108dfc76",
-   "bytes": 5599
+   "hash": "9a523cba60abb49d",
+   "bytes": 6007
   },
   "names-es.json": {
    "hash": "fd0563ed71334726",
@@ -88,6 +88,10 @@
   "rankings/mountain-1500.json": {
    "hash": "4e55ca60ab763f5d",
    "bytes": 122037
+  },
+  "rankings/holiday-1500.json": {
+   "hash": "394a9d8975638249",
+   "bytes": 177547
   },
   "rankings/euic2027-1500.json": {
    "hash": "a621043a419ef270",
@@ -182,6 +186,13 @@
    "cp": 1500,
    "title": "Mountain Cup",
    "count": 326
+  },
+  {
+   "key": "holiday-1500",
+   "cup": "holiday",
+   "cp": 1500,
+   "title": "Holiday Cup",
+   "count": 546
   },
   {
    "key": "euic2027-1500",
