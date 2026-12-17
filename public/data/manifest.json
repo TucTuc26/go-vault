@@ -1,35 +1,35 @@
 {
  "schema": 1,
- "builtAt": "2026-12-14T07:49:22.910Z",
- "dataVersion": "8fbd739b3dc83e39",
+ "builtAt": "2026-12-17T22:00:21.859Z",
+ "dataVersion": "4e65b4c019c1280b",
  "sources": [
   {
    "name": "PvPoke",
    "url": "https://github.com/pvpoke/pvpoke",
    "license": "MIT",
-   "version": "6951d5f4f18bf18b",
-   "fetchedAt": "2026-12-14T07:49:20.215Z"
+   "version": "f2c81afed692338f",
+   "fetchedAt": "2026-12-17T22:00:18.979Z"
   },
   {
    "name": "PokeMiners game_masters",
    "url": "https://github.com/PokeMiners/game_masters",
    "license": "Datos del juego (sin licencia explícita)",
    "version": "2026-08-28T07:35:50.208Z",
-   "fetchedAt": "2026-12-14T07:49:20.215Z"
+   "fetchedAt": "2026-12-17T22:00:18.979Z"
   },
   {
    "name": "PokeAPI",
    "url": "https://github.com/PokeAPI/pokeapi",
    "license": "BSD-3-Clause (datos)",
    "version": "master",
-   "fetchedAt": "2026-12-14T07:49:20.215Z"
+   "fetchedAt": "2026-12-17T22:00:18.979Z"
   },
   {
    "name": "PokeAPI sprites",
    "url": "https://github.com/PokeAPI/sprites",
    "license": "CC0 (sprites; por URL)",
    "version": "master",
-   "fetchedAt": "2026-12-14T07:49:20.215Z"
+   "fetchedAt": "2026-12-17T22:00:18.979Z"
   }
  ],
  "files": {
@@ -82,8 +82,8 @@
    "bytes": 281309
   },
   "rankings/mega-10000.json": {
-   "hash": "246212012c7e6020",
-   "bytes": 168240
+   "hash": "d54eccac39d0c35c",
+   "bytes": 168230
   },
   "rankings/mountain-1500.json": {
    "hash": "4e55ca60ab763f5d",
