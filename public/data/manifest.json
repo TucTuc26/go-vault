@@ -1,35 +1,35 @@
 {
  "schema": 1,
- "builtAt": "2026-12-17T22:00:21.859Z",
- "dataVersion": "4e65b4c019c1280b",
+ "builtAt": "2026-12-23T05:56:09.335Z",
+ "dataVersion": "a5d81bb969affe2d",
  "sources": [
   {
    "name": "PvPoke",
    "url": "https://github.com/pvpoke/pvpoke",
    "license": "MIT",
-   "version": "f2c81afed692338f",
-   "fetchedAt": "2026-12-17T22:00:18.979Z"
+   "version": "a88394c6fb1e9c7b",
+   "fetchedAt": "2026-12-23T05:56:07.097Z"
   },
   {
    "name": "PokeMiners game_masters",
    "url": "https://github.com/PokeMiners/game_masters",
    "license": "Datos del juego (sin licencia explícita)",
    "version": "2026-08-28T07:35:50.208Z",
-   "fetchedAt": "2026-12-17T22:00:18.979Z"
+   "fetchedAt": "2026-12-23T05:56:07.097Z"
   },
   {
    "name": "PokeAPI",
    "url": "https://github.com/PokeAPI/pokeapi",
    "license": "BSD-3-Clause (datos)",
    "version": "master",
-   "fetchedAt": "2026-12-17T22:00:18.979Z"
+   "fetchedAt": "2026-12-23T05:56:07.097Z"
   },
   {
    "name": "PokeAPI sprites",
    "url": "https://github.com/PokeAPI/sprites",
    "license": "CC0 (sprites; por URL)",
    "version": "master",
-   "fetchedAt": "2026-12-17T22:00:18.979Z"
+   "fetchedAt": "2026-12-23T05:56:07.097Z"
   }
  ],
  "files": {
@@ -38,12 +38,12 @@
    "bytes": 3604
   },
   "species.json": {
-   "hash": "115929428270fb01",
-   "bytes": 846915
+   "hash": "41f1fbf7b50a17d2",
+   "bytes": 851373
   },
   "moves.json": {
-   "hash": "76215c0e71260c62",
-   "bytes": 79968
+   "hash": "4f584d764a1e1795",
+   "bytes": 80836
   },
   "formats.json": {
    "hash": "8b1f81d3761145b6",
@@ -54,8 +54,8 @@
    "bytes": 6007
   },
   "names-es.json": {
-   "hash": "fd0563ed71334726",
-   "bytes": 25225
+   "hash": "f34772c46b87fdee",
+   "bytes": 25320
   },
   "rankings/all-1500.json": {
    "hash": "892913056d2ec9c6",
@@ -74,16 +74,16 @@
    "bytes": 73718
   },
   "rankings/mega-1500.json": {
-   "hash": "db62fdc2c5a2f49a",
-   "bytes": 353310
+   "hash": "3e4f4581f4b0d8cc",
+   "bytes": 353608
   },
   "rankings/mega-2500.json": {
-   "hash": "6deebb4544a93ce0",
-   "bytes": 281309
+   "hash": "8f89ec60353ef405",
+   "bytes": 281633
   },
   "rankings/mega-10000.json": {
-   "hash": "d54eccac39d0c35c",
-   "bytes": 168230
+   "hash": "2d7fc17b56461f9e",
+   "bytes": 168523
   },
   "rankings/mountain-1500.json": {
    "hash": "4e55ca60ab763f5d",
@@ -164,21 +164,21 @@
    "cup": "mega",
    "cp": 1500,
    "title": "Mega Great League",
-   "count": 1221
+   "count": 1222
   },
   {
    "key": "mega-2500",
    "cup": "mega",
    "cp": 2500,
    "title": "Mega Ultra League",
-   "count": 917
+   "count": 918
   },
   {
    "key": "mega-10000",
    "cup": "mega",
    "cp": 10000,
    "title": "Mega Master League",
-   "count": 474
+   "count": 475
   },
   {
    "key": "mountain-1500",
