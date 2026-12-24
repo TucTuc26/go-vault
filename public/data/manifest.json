@@ -1,35 +1,35 @@
 {
  "schema": 1,
- "builtAt": "2026-12-23T05:56:09.335Z",
- "dataVersion": "a5d81bb969affe2d",
+ "builtAt": "2026-12-24T22:49:55.633Z",
+ "dataVersion": "35858fea4c551dd0",
  "sources": [
   {
    "name": "PvPoke",
    "url": "https://github.com/pvpoke/pvpoke",
    "license": "MIT",
-   "version": "a88394c6fb1e9c7b",
-   "fetchedAt": "2026-12-23T05:56:07.097Z"
+   "version": "e5018a6840231c29",
+   "fetchedAt": "2026-12-24T22:49:50.061Z"
   },
   {
    "name": "PokeMiners game_masters",
    "url": "https://github.com/PokeMiners/game_masters",
    "license": "Datos del juego (sin licencia explícita)",
    "version": "2026-08-28T07:35:50.208Z",
-   "fetchedAt": "2026-12-23T05:56:07.097Z"
+   "fetchedAt": "2026-12-24T22:49:50.061Z"
   },
   {
    "name": "PokeAPI",
    "url": "https://github.com/PokeAPI/pokeapi",
    "license": "BSD-3-Clause (datos)",
    "version": "master",
-   "fetchedAt": "2026-12-23T05:56:07.097Z"
+   "fetchedAt": "2026-12-24T22:49:50.061Z"
   },
   {
    "name": "PokeAPI sprites",
    "url": "https://github.com/PokeAPI/sprites",
    "license": "CC0 (sprites; por URL)",
    "version": "master",
-   "fetchedAt": "2026-12-23T05:56:07.097Z"
+   "fetchedAt": "2026-12-24T22:49:50.061Z"
   }
  ],
  "files": {
@@ -46,12 +46,12 @@
    "bytes": 80836
   },
   "formats.json": {
-   "hash": "8b1f81d3761145b6",
-   "bytes": 3043
+   "hash": "f22922c4e3076ef5",
+   "bytes": 2818
   },
   "cups.json": {
-   "hash": "9a523cba60abb49d",
-   "bytes": 6007
+   "hash": "a0176ff4b729bb21",
+   "bytes": 5932
   },
   "names-es.json": {
    "hash": "f34772c46b87fdee",
@@ -85,13 +85,9 @@
    "hash": "2d7fc17b56461f9e",
    "bytes": 168523
   },
-  "rankings/mountain-1500.json": {
-   "hash": "4e55ca60ab763f5d",
-   "bytes": 122037
-  },
   "rankings/holiday-1500.json": {
-   "hash": "394a9d8975638249",
-   "bytes": 177547
+   "hash": "0fdb6446c2ebb3c3",
+   "bytes": 176860
   },
   "rankings/euic2027-1500.json": {
    "hash": "a621043a419ef270",
@@ -181,18 +177,11 @@
    "count": 475
   },
   {
-   "key": "mountain-1500",
-   "cup": "mountain",
-   "cp": 1500,
-   "title": "Mountain Cup",
-   "count": 326
-  },
-  {
    "key": "holiday-1500",
    "cup": "holiday",
    "cp": 1500,
    "title": "Holiday Cup",
-   "count": 546
+   "count": 542
   },
   {
    "key": "euic2027-1500",
