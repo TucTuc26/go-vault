@@ -1,35 +1,35 @@
 {
  "schema": 1,
- "builtAt": "2026-12-29T19:54:45.142Z",
- "dataVersion": "3798404a309683ad",
+ "builtAt": "2026-12-31T06:12:21.030Z",
+ "dataVersion": "e85cca52a8a3e02a",
  "sources": [
   {
    "name": "PvPoke",
    "url": "https://github.com/pvpoke/pvpoke",
    "license": "MIT",
-   "version": "0a82d70934ea7859",
-   "fetchedAt": "2026-12-29T19:54:40.395Z"
+   "version": "b0f16233893a51ae",
+   "fetchedAt": "2026-12-31T06:12:15.931Z"
   },
   {
    "name": "PokeMiners game_masters",
    "url": "https://github.com/PokeMiners/game_masters",
    "license": "Datos del juego (sin licencia explícita)",
    "version": "2026-08-28T07:35:50.208Z",
-   "fetchedAt": "2026-12-29T19:54:40.395Z"
+   "fetchedAt": "2026-12-31T06:12:15.931Z"
   },
   {
    "name": "PokeAPI",
    "url": "https://github.com/PokeAPI/pokeapi",
    "license": "BSD-3-Clause (datos)",
    "version": "master",
-   "fetchedAt": "2026-12-29T19:54:40.395Z"
+   "fetchedAt": "2026-12-31T06:12:15.931Z"
   },
   {
    "name": "PokeAPI sprites",
    "url": "https://github.com/PokeAPI/sprites",
    "license": "CC0 (sprites; por URL)",
    "version": "master",
-   "fetchedAt": "2026-12-29T19:54:40.395Z"
+   "fetchedAt": "2026-12-31T06:12:15.931Z"
   }
  ],
  "files": {
@@ -46,12 +46,12 @@
    "bytes": 80836
   },
   "formats.json": {
-   "hash": "79fa6f92773da13e",
-   "bytes": 2841
+   "hash": "cd21c75ff789f644",
+   "bytes": 2806
   },
   "cups.json": {
-   "hash": "c970ca8406c0fda3",
-   "bytes": 5640
+   "hash": "ddcd21f1eaad195e",
+   "bytes": 5259
   },
   "names-es.json": {
    "hash": "f34772c46b87fdee",
@@ -93,17 +93,13 @@
    "hash": "a621043a419ef270",
    "bytes": 110612
   },
-  "rankings/spectral-1500.json": {
-   "hash": "67d5dca9e9fdfc98",
-   "bytes": 82919
+  "rankings/bushido-1500.json": {
+   "hash": "45d704439d3e14b5",
+   "bytes": 128590
   },
-  "rankings/cauldron-2500.json": {
-   "hash": "e9d39c311a58e2cb",
-   "bytes": 118699
-  },
-  "rankings/battlefrontiermaster-10000.json": {
-   "hash": "16a0c1fff5e1804c",
-   "bytes": 151208
+  "rankings/untapped-10000.json": {
+   "hash": "832f9ae0e08e6ef0",
+   "bytes": 143297
   },
   "rankings/paw-1500.json": {
    "hash": "cf4c9deff3f10081",
@@ -191,25 +187,18 @@
    "count": 289
   },
   {
-   "key": "spectral-1500",
-   "cup": "spectral",
+   "key": "bushido-1500",
+   "cup": "bushido",
    "cp": 1500,
-   "title": "Battle Frontier (Spectral)",
-   "count": 189
+   "title": "Battle Frontier (Bushido)",
+   "count": 371
   },
   {
-   "key": "cauldron-2500",
-   "cup": "cauldron",
-   "cp": 2500,
-   "title": "Battle Frontier (Cauldron)",
-   "count": 307
-  },
-  {
-   "key": "battlefrontiermaster-10000",
-   "cup": "battlefrontiermaster",
+   "key": "untapped-10000",
+   "cup": "untapped",
    "cp": 10000,
-   "title": "Battle Frontier (Master)",
-   "count": 418
+   "title": "Battle Frontier (Untapped)",
+   "count": 389
   },
   {
    "key": "paw-1500",
